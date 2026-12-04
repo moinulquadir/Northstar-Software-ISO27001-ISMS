@@ -1,9 +1,9 @@
-Test,Criteria,Sample Evidence,Result
-Document control,Approved current documents,Policy register,Pass
-Access control,Approved and reviewed access,Access review,Pass
-Privileged access,Quarterly review,Privileged review,Pass
-Vulnerability management,Risk-based remediation,Vulnerability register,Pass
-Incident response,Records and lessons learned,Incident register,Pass
-Backup,Restore testing,Restore records,Pass
-Supplier security,Due diligence,Vendor register,Pass
-Internal audit,Independence and follow-up,Audit report,Pass
+Area,ISO 27001 Reference,Criteria,Evidence Sampled,Result,Reference
+Document control,Clause 7.5,Policies approved and reviewed within 12 months,Policy register; 5 of 20 policies,Minor nonconformity,CAPA-001
+Access control,A.5.15 / A.5.18,Access approved and reviewed quarterly,Q2 and Q3 access reviews; all 4 access requests (Aug–Sep),Conforms,
+Privileged access,A.8.2,Privileged accounts reviewed quarterly,Q3 privileged review record,Conforms,
+Vulnerability management,A.8.8,Critical vulnerabilities fixed within SLA,Vulnerability register; all 3 critical/high items,Conforms,
+Incident response,A.5.24 / A.5.26,Incidents logged with lessons learned,Incident register; all 3 incidents (Jul–Sep),Conforms,
+Backup and DR,A.8.13 / A.5.30,Restore and DR tests performed and documented,Backup restore record; DR test report,Conforms with observation,CAPA-002
+Supplier security,A.5.19 / A.5.22,Critical suppliers assessed annually,Supplier register; 3 critical suppliers,Observation,CAPA-004
+Management review,Clause 9.3,Management review held with required inputs,Management review minutes 2026-09-30,Conforms,
