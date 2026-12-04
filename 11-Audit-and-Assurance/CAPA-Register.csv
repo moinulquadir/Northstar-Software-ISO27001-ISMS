@@ -1,4 +1,5 @@
-CAPA ID,Source,Finding,Root Cause,Action,Owner,Due,Status
-CAPA-001,Internal audit,One policy review date not recorded,Document-control checklist incomplete,Add review-date validation,ISMS Manager,2026-10-10,Open
-CAPA-002,DR test,DNS runbook caused delay,Procedure not updated after architecture change,Update runbook and retest,Cloud Ops,2026-10-15,Open
-CAPA-003,Access review,One stale entitlement,Manager review missed role change,Add HR-to-IAM reconciliation,IT Manager,2026-10-20,Open
+CAPA ID,Source,Finding,Type,Root Cause,Action,Owner,Due,Status
+CAPA-001,Internal audit 2026-09,One controlled document (P-016) had no recorded review date,Minor nonconformity,Document-control checklist did not include review-date check,Add review-date field and check to document register,ISMS Manager,2026-10-10,Open
+CAPA-002,DR test 2026-09-20,DNS runbook out of date; 18-minute recovery delay,Corrective action,Runbook not updated after DNS architecture change,Update DNS runbook and run targeted retest,Cloud Operations Lead,2026-10-15,Open
+CAPA-003,Access review 2026-09-30,One role mismatch in Customer Support access,Corrective action,Manager review missed an internal role change,Add monthly HR-to-IAM role reconciliation,IT Manager,2026-10-20,Open
+CAPA-004,Internal audit 2026-09,Supplier reassessment evidence stored in several locations,Observation,No single repository for supplier assurance records,Centralize supplier assurance evidence in GRC folder,Vendor Management,2026-10-31,Open

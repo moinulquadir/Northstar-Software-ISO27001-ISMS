@@ -3,7 +3,7 @@
 ## Portfolio Scenario
 Northstar Software Labs is a fictional 180-person B2B SaaS company headquartered in New York with a remote workforce and an AWS-hosted workflow platform.
 
-This repository demonstrates an end-to-end ISO/IEC 27001:2022 Information Security Management System (ISMS) implementation exercise, including governance, scope, asset management, risk assessment and treatment, Statement of Applicability, policies, procedures, operational records, internal audit, corrective actions, management review, and certification readiness.
+A self-directed practice project: an end-to-end ISO/IEC 27001:2022 Information Security Management System (ISMS) implementation exercise, including governance, scope, asset management, risk assessment and treatment, Statement of Applicability, policies, procedures, operational records, internal audit, corrective actions, management review, and certification readiness.
 
 > **Important:** Northstar Software Labs, its assets, incidents, suppliers, evidence, audit results, and metrics are fictional/simulated for a cybersecurity GRC portfolio. This repository is not evidence that any organization is ISO 27001 certified.
 
@@ -24,7 +24,7 @@ This repository demonstrates an end-to-end ISO/IEC 27001:2022 Information Securi
 ## Portfolio Sections
 - `01-ISMS-Governance/` — scope, context, roles, project planning
 - `02-Risk-Management/` — methodology, risk register, requirements
-- `03-Policies/` — security policies
+- `03-Policies/` — condensed policy statements (one-page summaries, not full policy documents)
 - `04-Procedures/` — operational procedures
 - `05-Asset-Management/` — asset inventory and ownership
 - `06-Control-Implementation/` — access and control records
@@ -39,5 +39,10 @@ This repository demonstrates an end-to-end ISO/IEC 27001:2022 Information Securi
 ## Framework Alignment
 The project is designed around ISO/IEC 27001:2022 concepts and Annex A control themes. It demonstrates how a GRC practitioner can connect risks to controls, controls to policies/procedures, and procedures to operational evidence.
 
-## Working Principle
-The project intentionally includes realistic imperfections, findings, exceptions, corrective actions, and simulated test results rather than presenting a fictional organization as having perfect controls.
+## Audit Results (simulated)
+The September 2026 internal audit found **one minor nonconformity** (a policy missing its review date) and **two observations** (outdated DR runbook for DNS; supplier evidence stored in several places). Four corrective actions are tracked in the [CAPA register](11-Audit-and-Assurance/CAPA-Register.csv). See the [internal audit report](13-ISO-27001-Core-Documents/11-internal-audit-report.md) and [audit checklist](11-Audit-and-Assurance/Internal-Audit-Checklist.csv).
+
+## Limitations
+- Policies are short statements of intent; a real ISMS would need full policies with roles, exceptions and review history.
+- Records (access reviews, incidents, DR tests) are invented examples with small sample sizes.
+- Not evidence of certification; no external audit was performed.
